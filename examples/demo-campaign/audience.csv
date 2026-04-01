@@ -1,0 +1,2 @@
+email,name,company_name,title,segment,consent_status,unsubscribe_url,timezone,tags
+demo@example.com,Avery,Northstar Analytics,Head of Growth,SaaS,subscribed,https://example.com/unsubscribe,UTC,"lifecycle,trial"

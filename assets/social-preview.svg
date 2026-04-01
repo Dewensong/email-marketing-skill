@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" fill="none">
+  <rect width="1280" height="640" fill="#F8FAFC"/>
+  <rect x="40" y="40" width="1200" height="560" rx="32" fill="url(#bg)"/>
+  <rect x="86" y="104" width="520" height="88" rx="18" fill="#E2E8F0" opacity="0.15"/>
+  <text x="88" y="170" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700">email-marketing-skill</text>
+  <text x="88" y="248" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="28">Reusable email marketing skill with local-first setup,</text>
+  <text x="88" y="288" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="28">knowledge-driven drafting, SMTP/IMAP sending,</text>
+  <text x="88" y="328" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="28">and safety guardrails.</text>
+  <rect x="760" y="120" width="396" height="332" rx="28" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+  <text x="794" y="180" fill="#93C5FD" font-family="Consolas, Monaco, monospace" font-size="24">setup</text>
+  <text x="794" y="220" fill="#93C5FD" font-family="Consolas, Monaco, monospace" font-size="24">validate-audience</text>
+  <text x="794" y="260" fill="#93C5FD" font-family="Consolas, Monaco, monospace" font-size="24">preview-campaign</text>
+  <text x="794" y="300" fill="#93C5FD" font-family="Consolas, Monaco, monospace" font-size="24">send-campaign</text>
+  <text x="794" y="340" fill="#93C5FD" font-family="Consolas, Monaco, monospace" font-size="24">campaign-report</text>
+  <text x="88" y="506" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="24">Preview first. Send later. Verify before claiming success.</text>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="40" x2="1240" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+</svg>
