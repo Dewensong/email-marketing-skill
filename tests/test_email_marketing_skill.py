@@ -167,7 +167,8 @@ class EmailMarketingSkillTests(unittest.TestCase):
                 make_args(state_dir=tmp, workspace_knowledge_dir=str(workspace_dir)),
             )
             brand_info = payload["categories"]["brand"]
-            self.assertTrue(str(brand_info["effective_source"]).endswith("workspace-knowledge\\brand.md"))
+            effective_source = Path(brand_info["effective_source"])
+            self.assertEqual(effective_source.parts[-2:], ("workspace-knowledge", "brand.md"))
             self.assertEqual(brand_info["effective_layer"], "workspace_override")
 
     def test_validate_audience_supports_multiple_formats_and_dedupes(self) -> None:
